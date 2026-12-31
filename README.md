@@ -21,6 +21,8 @@ El proyecto mide la subocupación de los buses intermunicipales en Colombia y su
 | `notebooks/Fase1_ETL.ipynb` | Descarga los despachos mes a mes, valida cada mes contra el conteo de la API, cruza con DIVIPOLA, calcula distancias, aplica la limpieza documentada y carga a PostgreSQL | `datos/despachos_enriquecidos.parquet`, tabla `despachos_enriquecidos` en PostgreSQL, `results/tables/validacion_*.csv`, `limpieza_antes_despues.csv` |
 | `notebooks/Fase2_EDA.ipynb` | Análisis exploratorio con Polars: ocupación por ruta, terminal, hora, día, mes, festivos y distancia; correlaciones de Spearman | `results/figures/fig_eda_*.png`, `results/tables/eda_*.csv` |
 | `notebooks/Fase3_Modelado_Ambiental.ipynb` | Modelo de emisiones UPME, comparación entre la operación real y un escenario ideal al 80 % de ocupación, y sensibilidad a la capacidad del bus | `datos/fase3_dataset_emisiones.parquet`, `results/figures/fig_f3_*.png`, `results/tables/fase3_*.csv` |
+| `notebooks/Fase4_Modelo_Dimensional.ipynb` | Modelo en estrella en PostgreSQL para Power BI | `results/tables/fase4_*.csv` |
+| `notebooks/Fase5_Modelado_Predictivo.ipynb` | Predicción de la demanda por ruta y día: once modelos, Optuna, validación temporal, ablación por bloques, pruebas de hipótesis (Friedman, Wilcoxon, Diebold-Mariano) y SHAP | `results/tables/fase5_*.csv`, `metricas_por_particion.csv`, `results/figures/fig_f5_*.png` |
 
 Las cifras de los informes se leen de `results/tables/`; ninguna se escribe a mano.
 

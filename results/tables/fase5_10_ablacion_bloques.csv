@@ -1,0 +1,13 @@
+variante,n_variables,RMSE_cv,RMSE_prueba,R2_prueba
+Modelo completo (variables seleccionadas),11,371.7292,304.9702,0.8615
+Sin calendario,9,371.2304,302.9744,0.8634
+Sin rezagos,8,407.1657,306.2295,0.8604
+Sin ventana móvil,7,375.3373,313.9755,0.8533
+Sin dominio (distancia y departamento),9,374.8109,310.2073,0.8568
+Sin rezagos ni ventana móvil,4,461.0762,440.7932,0.7108
+Solo calendario,2,916.6093,855.3697,-0.0892
+Solo rezagos,3,386.0447,317.2704,0.8502
+Solo ventana móvil,4,413.5622,304.0759,0.8624
+Completo + las 7 de calendario descartadas,18,369.058,297.7703,0.868
+Sin ingeniería (solo variables base),5,449.8444,394.8705,0.7679
+Línea base ingenua,1,499.6407,354.6728,0.8127

@@ -1,0 +1,11 @@
+comparacion,p_bilateral
+Random Forest vs GRU,0.0625
+Random Forest vs KNN,0.0625
+Random Forest vs Lasso,0.0625
+Random Forest vs LightGBM,0.3125
+Random Forest vs Línea base ingenua,0.0625
+Random Forest vs MLP,0.0625
+Random Forest vs Regresión lineal,0.0625
+Random Forest vs Ridge,0.0625
+Random Forest vs SVR,0.0625
+Random Forest vs Árbol de decisión,0.0625
