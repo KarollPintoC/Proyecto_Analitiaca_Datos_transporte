@@ -21,3 +21,4 @@ datos/raw/
 
 # Variables de entorno (credenciales locales)
 .env
+datos/raw_respaldo_offset/
